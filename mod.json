@@ -1,0 +1,11 @@
+{
+  "name": "ChallengeBadEndBlocklist",
+  "displayName": "Challenge Bad End Blocklist (Unofficial Fan Mod)",
+  "version": "0.1.0",
+  "author": "Miku",
+  "requires": { "UE4SS": ">=4.0.0", "PukeyFramework": ">=0.3.0" },
+  "gameVersion": "1.0.0",
+  "hotkeys": [],
+  "unofficial": true,
+  "containsOfficialAssets": false
+}
