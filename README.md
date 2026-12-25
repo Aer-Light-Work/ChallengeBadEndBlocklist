@@ -101,11 +101,11 @@ If you haven't unlocked all of the endings, or haven't reached 99 Showdowns in H
 ---
 
 
-| In 99 Showndowns mode | Vanilla | With the mod | Tested in game |
+| In 99 Showdowns in Hell mode | Vanilla | With the mod | Tested in game |
 |---|---|---|---|
 | Bust with 0 candles | _PERDITION_ Ending, have to return to title screen to start a new round | Retry same round | Yes |
 | Overkill bust | May trigger _DARLING DIED_ | Retry the same round | \*Yes and No.|
-| Your Alcohol limit reaches 0 | _SELF-POLLUTION_ | Limit stays at 1 no matter what | Yes |
+| Your max intoxication reaches 0 | _SELF-POLLUTION_ | Limit stays at 1 no matter what | Yes |
 | _PANDORA'S BOX_, _LUSSURIA_, _COCYTUS_, _BEHOLD, HELL IS WITHIN YOU_ | Cannot fire in Vanilla 99 Showdowns mode | \*\*Best-effort block of the ending record | **No** |
 
  _\*: I haven't triggered it yet during my testing rounds, but it's a question of probability in the Vanilla game also. Might be problems with it._
