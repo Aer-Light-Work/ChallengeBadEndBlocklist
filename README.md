@@ -1,35 +1,49 @@
-【非官方粉丝衍生作品】
-本模组为粉丝制作的非官方衍生作品，与 WHO YOU / Alliance Arts Inc. 无任何关联，
-未获得官方认可，亦不代表任何官方内容。本模组需要正版《PUKEY GODDESS SHOT TRICK》
-方可运行。游戏中的饮酒内容均为虚构，请勿在现实中模仿；未满 20 岁或法定饮酒年龄者禁止饮酒。
+> 声明
+> 
+> 【非官方粉丝衍生作品】
+> 
+> 本模组为粉丝制作的非官方衍生作品，与 WHO YOU / Alliance Arts Inc. 无任何关联，
+> 未获得官方认可，亦不代表任何官方内容。本模组需要正版《PUKEY GODDESS SHOT TRICK》
+> 方可运行。游戏中的饮酒内容均为虚构，请勿在现实中模仿！未满 法定饮酒年龄者禁止饮酒。
+> 
+> Disclaimer
+> 
+> [Unofficial Fan-made Derivative Work]
+> 
+> This mod is an unofficial fan-made derivative work and is not affiliated with or
+> endorsed by WHO YOU / Alliance Arts Inc., nor does it represent any official content.
+> It requires a legitimate copy of PUKEY GODDESS SHOT TRICK. All drinking in the game
+> is fictional. Do not imitate it in real life. No drinking under your
+> local legal drinking age.
 
-[Unofficial Fan-made Derivative Work]
-This mod is an unofficial fan-made derivative work and is not affiliated with or
-endorsed by WHO YOU / Alliance Arts Inc., nor does it represent any official content.
-It requires a legitimate copy of PUKEY GODDESS SHOT TRICK. All drinking in the game
-is fictional. Do not imitate it in real life. No drinking under 20 or under your
-local legal drinking age.
+---
 
 # ChallengeBadEndBlocklist
 
 [English](#english)
 
-让《酒鬼女神的酒诡》（PUKEY GODDESS SHOT TRICK，Steam 4150720）的 **99 Showdowns in Hell**
-模式不再进入 BAD END：没有蜡烛时输掉对局，也像还有蜡烛一样在洗手间醒来、重打同一轮。
-**剧情模式的结局不受影响。**
+让《酒鬼女神的酒诡》的 **地狱的 99 场对决 (aka. 挑战模式)** 下不再进入 BE! 即便是在剩余生命次数为0时，仍然继续在卫生间呕吐后再战本轮。
+**注意：剧情模式的结局不受影响。**
 
-> 本 README 会提及结局名称（剧透）。
+## ❗ Spoilers Warning | 剧透警告 
+本 README 会提及部分隐藏结局名称，涉及剧透！如果你还尚未解锁全部隐藏结局 / 尚未解锁挑战模式，建议谨慎阅览以下内容。
+
+---
 
 ## 效果
 
 | 99 模式中的情况 | 原版 | 安装后 | 实机验证 |
 |---|---|---|---|
-| 0 蜡烛时醉倒 | PERDITION，回到第 1 轮 | 同一轮重试 | 是 |
-| 严重过量（overkill） | 可能触发 DARLING DIED | 同一轮重试 | 是 |
-| 酒量上限归零 | SELF-POLLUTION | 上限保持为 1 | 是 |
-| PANDORA'S BOX、LUSSURIA、COCYTUS、BEHOLD | 原版 99 模式不会触发 | 尽力拦截结局记录 | **否** |
+| 剩余生命为 0 时输掉对局 | 永劫沉沦 BE，只能回到标题界面重开 | 回到卫生间，同一轮重试 | ✔ |
+| 以自己超量输掉对局 | 可能触发 甜心已死 | 同一轮重试 | ✔+❌，目前尚未触发\* |
+| 因使用冰锥等酒量上限归零 | 自我亵渎 | 酒量上限锁死在 1 | ✔ |
+| 潘多拉魔盒、为你沉醉、极寒冰狱、心生地狱 | 原版 地狱99轮 挑战模式不会触发 | 尽力拦截结局记录 | **❌** |
 
-`A TOAST TO HELL`、`GODDESS REGAINED`、`PARADISE LOST`、`RIVEDER LE STELLE` 不在屏蔽范围内。
+_\*: 原版本来就是概率问题，我没触发过，但是我的确目前没单独测试证明无法触发。_
+
+显然，`为地狱干杯`、`女神重临`、`失乐园`、`重见繁星` 不在屏蔽范围内。
+
+*\*\*:除了第一个之外，其他的在 99轮挑战模式 下也不可能触发的吧……*
 
 ## 安装
 
@@ -66,25 +80,37 @@ local legal drinking age.
 | `neutralFamOnLoss` | `false` | 扩展功能：失败后 Femme 不做反应动作（包括那个诡异表情），改为普通待机 |
 | `debugLog` / `debugHotkeys` | `false` | 调试日志；热键 F4–F7、F9 |
 
-## 已知限制
+## 已知“问题”
 
 - 剧情模式的回归测试没有做过。所有守卫都以 `IsInChallengeMode()` 为前提。
-- 双方同时醉倒（平局）时，补给的蜡烛是否会被消耗未经验证。
+- 平局时，是否会消耗剩余生命没有单独测试变量值。不过，从表观来看，的确正常触发了重赛。
 - 模组不直接读写存档文件；游戏照常自动保存当前进度（包括蜡烛数）。
 - 游戏更新可能让模组失效。日志在 `<ue4ss>\PukeyFramework.log`。
 
 ## English
 
-Keeps the **99 Showdowns in Hell** mode of PUKEY GODDESS SHOT TRICK out of its bad ends: losing
-with no candles left wakes you in the restroom to retry the same round, just like losing a candle.
-**Story-mode endings are untouched.** (Ending names below are spoilers.)
+Keeps the **99 Showdowns in Hell** mode of PUKEY GODDESS SHOT TRICK / Drunken Goddess Reflux out of its bad ends: losing
+with no lives left wakes you in the restroom to retry the same round, just like losing a candle normally.
+**Story-mode endings are untouched.** 
 
-| In 99 mode | Vanilla | With the mod | Tested in game |
+## ❗ Spoilers Alert
+The content below is going to mention some hidden endings, so spoilers!
+If you haven't unlocked all of the endings, or haven't reached 99 Showdowns in Hell mode, exercise caution when reading the content below.
+**You have been warned about spoilers.**
+
+---
+
+
+| In 99 Showndowns mode | Vanilla | With the mod | Tested in game |
 |---|---|---|---|
-| Bust with 0 candles | PERDITION, back to round 1 | retry same round | yes |
-| Overkill bust | may trigger DARLING DIED | retry same round | yes |
-| Alcohol limit reaches 0 | SELF-POLLUTION | limit stays at 1 | yes |
-| PANDORA'S BOX, LUSSURIA, COCYTUS, BEHOLD | cannot fire in vanilla 99 mode | best-effort block of the ending record | **no** |
+| Bust with 0 candles | _PERDITION_ Ending, have to return to title screen to start a new round | Retry same round | Yes |
+| Overkill bust | May trigger _DARLING DIED_ | Retry the same round | \*Yes and No.|
+| Your Alcohol limit reaches 0 | _SELF-POLLUTION_ | Limit stays at 1 no matter what | Yes |
+| _PANDORA'S BOX_, _LUSSURIA_, _COCYTUS_, _BEHOLD, HELL IS WITHIN YOU_ | Cannot fire in Vanilla 99 Showdowns mode | \*\*Best-effort block of the ending record | **No** |
+
+ _\*: I haven't triggered it yet during my testing rounds, but it's a question of probability in the Vanilla game also. Might be problems with it._
+ 
+ _\**: Yes, I do know in Vanilla game those won't be fired, but there IS code for blocking those just in case some other mods caused it. You know, the typical stuff agents do when coding with your ideas._
 
 **Install** (game 1.0.0, bundled RE-UE4SS v4.0.0): back up your saves; copy `shared/` and
 `PukeyModFramework/` from [PukeyModKit](https://github.com/ckccbaize/PukeyModKit) into `ue4ss\Mods\`;
@@ -94,8 +120,10 @@ add `shared/UEHelpers/` from the RE-UE4SS v4.0.0 release if missing; clone this 
 **Config**: `Scripts/config/config.lua`. The optional `neutralFamOnLoss` (default `false`) replaces
 Femme's post-loss reaction, including the eerie expression, with her normal idle.
 
-**Limits**: Story mode was not regression-tested; a double bust (draw) is unverified; the mod does
-not access save files directly, though the game autosaves your run as usual.
+**Limits**: 
+- Story mode was not regression-tested.
+- Whether Draw causes life lost is not explicitly tested with code accessing variables, but from my experience, it works as usual like vanilla, resulting in a rematch with her.
+- the mod does not access save files directly, though the game autosaves your run as usual.
 
 ## License
 
