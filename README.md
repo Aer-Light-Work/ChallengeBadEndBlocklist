@@ -47,7 +47,7 @@ _\*: 原版本来就是概率问题，我没触发过，但是我的确目前没
 
 ## 安装
 
-需要游戏版本 1.0.0 与游戏自带的 RE-UE4SS v4.0.0。`<ue4ss>` 指
+需要游戏版本 1.0.0 / 1.0.2 与游戏自带的 RE-UE4SS v4.0.0。`<ue4ss>` 指
 `PUKEY_GODDESS_SHOT_TRICK\PUKEY_GODDESS_SHOT_TRICK\Binaries\Win64\ue4ss`。
 
 1. **先备份存档**：`%USERPROFILE%\AppData\LocalLow\AllianceArts\PUKEY_GODDESS_SHOT_TRICK\*.sav`。
@@ -112,7 +112,7 @@ If you haven't unlocked all of the endings, or haven't reached 99 Showdowns in H
  
  _\**: Yes, I do know in Vanilla game those won't be fired, but there IS code for blocking those just in case some other mods caused it. You know, the typical stuff agents do when coding with your ideas._
 
-**Install** (game 1.0.0, bundled RE-UE4SS v4.0.0): back up your saves; copy `shared/` and
+**Install** (game 1.0.0, 1.0.2, with RE-UE4SS v4.0.0): back up your saves; copy `shared/` and
 `PukeyModFramework/` from [PukeyModKit](https://github.com/ckccbaize/PukeyModKit) into `ue4ss\Mods\`;
 add `shared/UEHelpers/` from the RE-UE4SS v4.0.0 release if missing; clone this repo to
 `ue4ss\Mods\ChallengeBadEndBlocklist\`; put `PukeyModFramework : 1` in `ue4ss\Mods\mods.txt`.
